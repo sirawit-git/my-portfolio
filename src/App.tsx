@@ -122,7 +122,7 @@ function App() {
           <p className="about-intro">
             Hi, I'm Champ. A Computer Engineering
             student at <span className="nowrap">Chiang Mai</span>
-            {' '}University.
+           {' '}University.
           </p>
 
           <p className="about-description">
@@ -227,11 +227,13 @@ function App() {
         </p>
 
         <a
-          href="mailto:YOUR_EMAIL@example.com"
+          href="https://www.instagram.com/38.dollar/"
+          target="_blank"
+          rel="noopener noreferrer"
           className="btn-primary"
-        >
-          Say Hello ↗
-        </a>
+          >
+            My Artwork ↗
+      </a>
       </section>
 
       <footer>
