@@ -102,19 +102,28 @@ function App() {
         </div>
       </div>
 
-      {/* About Section */}
-      <section className="about-section" id="about">
-        <div className="section-tag">
-          [ 001 — ABOUT ME ]
-        </div>
+      
+{/* About Section */}
+<section className="about-section" id="about">
 
-        <h2>
-          A LITTLE
-          <br />
-          <span>ABOUT</span> ME.
-        </h2>
+  <div className="section-tag">
+    [ 001 — ABOUT ME ]
+  </div>
 
-        <p className="about-description">
+  <div className="about-layout">
+
+    {/* LEFT SIDE */}
+    <div className="about-left">
+
+      <h2>
+        A LITTLE
+        <br />
+        <span>ABOUT</span> ME.
+      </h2>
+
+      <div className="about-text">
+
+        <p>
           Not a resume. Not a portfolio.
           Just a small corner of the internet
           where you can get to know me.
@@ -122,15 +131,62 @@ function App() {
           and everything in between.
         </p>
 
-        <p className="about-description">
-          Champ. - Hey! I'm all about freedom, art, and design. In my free time, I love shooting hoops and sketching at cafés. I'm also really into theories and open-ended questions that make you think. Nice to meet you!
+        <p>
+          Champ. - Hey! I'm all about freedom,
+          art, and design. In my free time,
+          I love shooting hoops and sketching
+          at cafés. I'm also really into
+          theories and open-ended questions
+          that make you think. Nice to meet you!
         </p>
 
-        <div className="about-note">
-          <span>✳</span>
-          STILL FIGURING THINGS OUT.
+      </div>
+
+      <div className="about-note">
+        <span>✳</span>
+        STILL FIGURING THINGS OUT.
+      </div>
+
+    </div>
+
+    {/* RIGHT SIDE - COLLAGE IMAGE */}
+    <div className="about-visual">
+
+      <div className="image-sticker">
+        NO. 001
+      </div>
+
+      <div className="image-tape"></div>
+
+      <div className="about-photo-frame">
+
+        <img
+          src="/images/about-photo.jpg"
+          alt="A portrait of me"
+          className="about-photo"
+        />
+
+        <div className="photo-caption">
+          <span>THAT'S ME.</span>
+          <span>EST. 2026</span>
         </div>
-      </section>
+
+      </div>
+
+      <div className="photo-decoration">
+        ✳
+      </div>
+
+      <div className="photo-side-text">
+        A MOMENT IN MY WORLD
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
 
       {/* Interests Section */}
       <section className="interests-section" id="interests">
